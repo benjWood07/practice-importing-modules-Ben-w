@@ -1,0 +1,21 @@
+{
+  "name": "practice-importing-modules-ben-w",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benjWood07/practice-importing-modules-Ben-w.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/benjWood07/practice-importing-modules-Ben-w/issues"
+  },
+  "homepage": "https://github.com/benjWood07/practice-importing-modules-Ben-w#readme"
+}

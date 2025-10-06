@@ -1,7 +1,8 @@
 // taskManager.js
 function addTask(tasks, task) {
     tasks.push(task);
-    return tasks;
+    //return tasks;
+    console.log(`Task "${task}" added!`);
 }
 
 function listTasks(tasks) {

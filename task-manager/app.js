@@ -8,13 +8,12 @@ const tasksFilePath = path.join(__dirname, 'tasks.json');       //define the fil
 let tasks = fileHandler.loadTasks(tasksFilePath);       //load existing tasks from file
 console.log('Loading existing tasks...');
 
-console.log('\nAdding new tasks...');       //add new tasks to the list
+console.log('Adding new tasks...');       //add new tasks to the list
 taskManager.addTask(tasks, 'Complete Node.js project');
 taskManager.addTask(tasks, 'Review error handling concepts');
 taskManager.addTask(tasks, 'Practice modular programming');
+   
+taskManager.listTasks(tasks);      //list all tasks
 
-console.log('\n');      //list all tasks
-taskManager.listTasks(tasks);
-
-console.log('\nSaving tasks to file...');      //save the updated task list back to the file
+console.log('Saving tasks to file...');      //save the updated task list back to the file
 fileHandler.saveTasks(tasksFilePath, tasks);
